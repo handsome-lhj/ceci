@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ceci Events | Luxury Event Planning</title>
+  <title>Ceci Events | Lusaka's Premier Event Planner</title>
   <style>
     * {
       margin: 0;
@@ -13,30 +13,29 @@
 
     body {
       font-family: 'Poppins', 'Inter', system-ui, -apple-system, sans-serif;
-      background-color: #fef9f0;
+      background-color: #fefaf5;
       color: #1e1a15;
       scroll-behavior: smooth;
     }
 
-    /* luxury color palette */
     :root {
-      --gold: #c6a43f;
-      --gold-dark: #a07e2e;
-      --cream: #fef9f0;
+      --gold: #d4af37;
+      --gold-dark: #b88b1f;
+      --cream: #fefaf5;
       --charcoal: #2c2824;
       --soft-black: #1a1612;
+      --warm-brown: #8b6946;
     }
 
-    /* navigation */
     .navbar {
       position: fixed;
       top: 0;
       width: 100%;
-      background: rgba(254, 249, 240, 0.95);
+      background: rgba(254, 250, 245, 0.96);
       backdrop-filter: blur(10px);
-      padding: 1.2rem 2rem;
+      padding: 1rem 2rem;
       z-index: 1000;
-      border-bottom: 1px solid rgba(198, 164, 63, 0.2);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.3);
       transition: all 0.3s;
     }
 
@@ -61,7 +60,7 @@
 
     .nav-links {
       display: flex;
-      gap: 2.2rem;
+      gap: 2rem;
       list-style: none;
     }
 
@@ -82,10 +81,9 @@
       cursor: pointer;
     }
 
-    /* hero section */
     .hero {
       min-height: 90vh;
-      background: linear-gradient(135deg, #fdf6e8 0%, #f5ebd4 100%);
+      background: linear-gradient(107deg, #fef7ed 0%, #f5efe3 100%);
       display: flex;
       align-items: center;
       padding: 7rem 2rem 4rem;
@@ -115,12 +113,11 @@
       font-size: 1.1rem;
       color: #4a4540;
       margin-bottom: 2rem;
-      max-width: 500px;
     }
 
     .btn {
       display: inline-block;
-      padding: 1rem 2.2rem;
+      padding: 0.9rem 2rem;
       border-radius: 50px;
       text-decoration: none;
       font-weight: 600;
@@ -136,7 +133,7 @@
     .btn-primary:hover {
       background: var(--gold-dark);
       transform: translateY(-2px);
-      box-shadow: 0 8px 20px rgba(198, 164, 63, 0.3);
+      box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
     }
 
     .btn-outline {
@@ -150,19 +147,19 @@
       color: white;
     }
 
-    .hero-image {
-      background: linear-gradient(45deg, #e8ddcd, #d4c5b2);
-      border-radius: 30px;
-      height: 400px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.2rem;
-      color: #8b7a66;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+    .hero-image img {
+      width: 100%;
+      height: auto;
+      border-radius: 32px;
+      object-fit: cover;
+      box-shadow: 0 25px 35px -12px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
     }
 
-    /* sections */
+    .hero-image img:hover {
+      transform: scale(1.01);
+    }
+
     .section {
       padding: 5rem 2rem;
       max-width: 1300px;
@@ -182,21 +179,19 @@
       margin: 0 auto 3rem;
     }
 
-    /* services grid */
     .services-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 2rem;
-      margin-top: 2rem;
     }
 
     .service-card {
       background: white;
       padding: 2rem;
-      border-radius: 24px;
-      box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+      border-radius: 28px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.03);
       transition: all 0.3s;
-      border: 1px solid #f0e5d8;
+      border: 1px solid #f0e2d2;
       text-align: center;
     }
 
@@ -211,37 +206,26 @@
       margin-bottom: 1rem;
     }
 
-    .service-card h3 {
-      font-size: 1.5rem;
-      margin-bottom: 1rem;
-    }
-
-    /* portfolio gallery */
     .gallery-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.5rem;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.8rem;
     }
 
-    .gallery-item {
-      aspect-ratio: 4/3;
-      background: linear-gradient(145deg, #e5d9cc, #d6c8b8);
+    .gallery-item img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
       border-radius: 24px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #9b8a74;
-      font-weight: 500;
       transition: all 0.3s;
-      cursor: pointer;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.1);
     }
 
-    .gallery-item:hover {
+    .gallery-item img:hover {
       transform: scale(0.98);
-      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.15);
     }
 
-    /* about */
     .about-content {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -252,7 +236,6 @@
     .about-text p {
       margin-bottom: 1rem;
       line-height: 1.6;
-      color: #3c3732;
     }
 
     .about-stats {
@@ -261,17 +244,12 @@
       margin-top: 1.5rem;
     }
 
-    .stat {
-      text-align: center;
-    }
-
     .stat-number {
       font-size: 2.2rem;
       font-weight: 700;
       color: var(--gold);
     }
 
-    /* contact form */
     .contact-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -285,8 +263,8 @@
     input, select, textarea {
       width: 100%;
       padding: 1rem;
-      border: 1px solid #ddd2c4;
-      border-radius: 16px;
+      border: 1px solid #e2d5c6;
+      border-radius: 20px;
       font-family: inherit;
       background: white;
     }
@@ -294,13 +272,6 @@
     input:focus, textarea:focus {
       outline: none;
       border-color: var(--gold);
-    }
-
-    .contact-info p {
-      margin-bottom: 1rem;
-      display: flex;
-      align-items: center;
-      gap: 0.8rem;
     }
 
     .footer {
@@ -322,10 +293,7 @@
         display: block;
       }
       .hero-content h1 {
-        font-size: 2.5rem;
-      }
-      .section {
-        padding: 3rem 1.5rem;
+        font-size: 2.4rem;
       }
     }
   </style>
@@ -349,121 +317,81 @@
 <section id="home" class="hero">
   <div class="hero-container">
     <div class="hero-content">
-      <h1>Where <span class="highlight">moments</span> become <span class="highlight">masterpieces</span></h1>
-      <p>Ceci Events crafts unforgettable weddings, corporate galas, and private celebrations with elegance and precision.</p>
+      <h1>Lusaka’s finest <span class="highlight">events</span>, crafted with <span class="highlight">soul</span></h1>
+      <p>Ceci Events — from intimate garden parties to grand corporate galas in Zambia. We bring your vision to life.</p>
       <div>
-        <a href="#contact" class="btn btn-primary">Plan Your Event →</a>
-        <a href="#services" class="btn btn-outline">Explore Services</a>
+        <a href="#contact" class="btn btn-primary">Plan your moment →</a>
+        <a href="#services" class="btn btn-outline">Explore</a>
       </div>
     </div>
     <div class="hero-image">
-      ✨ Signature Event Curation ✨
+      <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800&auto=format" alt="Luxury event decor">
     </div>
   </div>
 </section>
 
 <section id="services" class="section">
-  <h2 class="section-title">Our Services</h2>
-  <p class="section-subtitle">Full-service planning tailored to your vision — from concept to execution.</p>
+  <h2 class="section-title">What we create</h2>
+  <p class="section-subtitle">Full-service planning in Lusaka & beyond — every detail, perfectly executed.</p>
   <div class="services-grid">
-    <div class="service-card">
-      <div class="service-icon">💍</div>
-      <h3>Weddings</h3>
-      <p>Romantic, bespoke weddings that reflect your love story. Venue, design, coordination & more.</p>
-    </div>
-    <div class="service-card">
-      <div class="service-icon">🏢</div>
-      <h3>Corporate Events</h3>
-      <p>Galas, conferences, product launches — flawless execution for your brand.</p>
-    </div>
-    <div class="service-card">
-      <div class="service-icon">🎉</div>
-      <h3>Private Parties</h3>
-      <p>Milestone birthdays, anniversaries, intimate gatherings with a luxury touch.</p>
-    </div>
-    <div class="service-card">
-      <div class="service-icon">🖼️</div>
-      <h3>Event Design</h3>
-      <p>Floral, lighting, decor & styling — creating immersive atmospheres.</p>
-    </div>
+    <div class="service-card"><div class="service-icon">💍</div><h3>Weddings</h3><p>Romantic, bespoke weddings across Lusaka’s finest venues.</p></div>
+    <div class="service-card"><div class="service-icon">🏢</div><h3>Corporate Events</h3><p>Galas, conferences & product launches with flawless precision.</p></div>
+    <div class="service-card"><div class="service-icon">🎉</div><h3>Private Parties</h3><p>Milestone birthdays & intimate celebrations with a luxury touch.</p></div>
+    <div class="service-card"><div class="service-icon">🖼️</div><h3>Design & Decor</h3><p>Floral, lighting, styling — immersive atmospheres.</p></div>
   </div>
 </section>
 
 <section id="portfolio" class="section">
-  <h2 class="section-title">Recent Celebrations</h2>
-  <p class="section-subtitle">A glimpse into our world of curated excellence.</p>
+  <h2 class="section-title">Moments we’ve crafted</h2>
+  <p class="section-subtitle">Real events in Lusaka and across Zambia.</p>
   <div class="gallery-grid">
-    <div class="gallery-item">🌸 Garden Wedding</div>
-    <div class="gallery-item">🥂 Corporate Gala</div>
-    <div class="gallery-item">🎂 50th Birthday</div>
-    <div class="gallery-item">🏛️ Museum Fundraiser</div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1464366400600-2408d246bd7b?w=600&auto=format" alt="Wedding setup"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1478147427282-58a87a120781?w=600&auto=format" alt="Corporate gala"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=600&auto=format" alt="Birthday party decor"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600&auto=format" alt="Elegant table setting"></div>
   </div>
 </section>
 
 <section id="about" class="section">
   <div class="about-content">
     <div class="about-text">
-      <h2 class="section-title" style="text-align:left;">Behind Ceci Events</h2>
-      <p>Founded by Cecilia Moreno, Ceci Events brings over 12 years of experience in luxury event production. We believe every event should feel effortless for the host and magical for the guests.</p>
-      <p>Our team handles logistics, design, vendor management, and on-the-day coordination — so you can truly enjoy your celebration.</p>
-      <div class="about-stats">
-        <div class="stat"><div class="stat-number">250+</div><div>Events</div></div>
-        <div class="stat"><div class="stat-number">50+</div><div>Vendors</div></div>
-        <div class="stat"><div class="stat-number">100%</div><div>Stress-free</div></div>
-      </div>
+      <h2 class="section-title" style="text-align:left;">The heart behind Ceci</h2>
+      <p>Founded by Cecilia Moreno, Ceci Events brings international flair to Lusaka. We’ve orchestrated over 200+ weddings, corporate launches, and cultural celebrations across Zambia.</p>
+      <p>Our superpower? Stress-free luxury. We handle vendors, logistics, design — so you enjoy the magic.</p>
+      <div class="about-stats"><div class="stat"><div class="stat-number">200+</div><div>Events</div></div><div class="stat"><div class="stat-number">100%</div><div>Happy clients</div></div></div>
     </div>
-    <div class="hero-image" style="height: 300px;">✨ Cecilia Moreno ✨<br>Founder & Creative Director</div>
+    <div class="hero-image"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&auto=format" alt="Cecilia portrait"></div>
   </div>
 </section>
 
 <section id="contact" class="section">
-  <h2 class="section-title">Let's Create Together</h2>
-  <p class="section-subtitle">Tell us about your vision — we’ll make it unforgettable.</p>
+  <h2 class="section-title">Let’s bring your vision to Lusaka</h2>
+  <p class="section-subtitle">Tell us about your event — we’ll reply within 24 hours.</p>
   <div class="contact-grid">
     <form id="contactForm">
-      <div class="form-group">
-        <input type="text" id="name" placeholder="Full name *" required>
-      </div>
-      <div class="form-group">
-        <input type="email" id="email" placeholder="Email address *" required>
-      </div>
-      <div class="form-group">
-        <input type="tel" id="phone" placeholder="Phone number">
-      </div>
-      <div class="form-group">
-        <select id="eventType">
-          <option>Select event type</option>
-          <option>Wedding</option>
-          <option>Corporate Event</option>
-          <option>Private Party</option>
-          <option>Other</option>
-        </select>
-      </div>
-      <div class="form-group">
-        <textarea rows="3" id="message" placeholder="Tell us about your vision..."></textarea>
-      </div>
-      <button type="submit" class="btn btn-primary" style="width:100%">Send Inquiry</button>
-      <p style="font-size:0.75rem; margin-top:1rem;">We’ll respond within 24 hours.</p>
+      <div class="form-group"><input type="text" id="name" placeholder="Full name *" required></div>
+      <div class="form-group"><input type="email" id="email" placeholder="Email *" required></div>
+      <div class="form-group"><input type="tel" id="phone" placeholder="Phone (Zambia)"></div>
+      <div class="form-group"><select id="eventType"><option>Wedding</option><option>Corporate Event</option><option>Private Party</option><option>Other</option></select></div>
+      <div class="form-group"><textarea rows="3" id="message" placeholder="Your dream event..."></textarea></div>
+      <button type="submit" class="btn btn-primary" style="width:100%">Send inquiry ✨</button>
     </form>
     <div class="contact-info">
-      <p>📧 hello@cecievents.com</p>
-      <p>📞 +1 (555) 789-0123</p>
-      <p>📍 Miami | New York | Los Angeles</p>
-      <p>⏰ Mon-Fri: 9am - 7pm EST</p>
-      <div style="margin-top:2rem; background:#f5ebd4; padding:1rem; border-radius:20px;">
-        ✨ Follow us: @cecievents
-      </div>
+      <p>📍 <strong>Lusaka, Zambia</strong> — Roma Park, off Great East Road</p>
+      <p>📧 hello@cecievents.zm</p>
+      <p>📞 +260 97 123 4567</p>
+      <p>⏰ Mon-Fri: 9am - 6pm (CAT)</p>
+      <div style="margin-top:2rem; background:#f5ebd4; padding:1.2rem; border-radius:28px;">✨ Follow us: @cecievents_lusaka</div>
     </div>
   </div>
 </section>
 
 <footer class="footer">
-  <p>© 2026 Ceci Events — Luxury Event Planning. All rights reserved.</p>
-  <p style="margin-top:0.5rem;">Creating moments that last a lifetime.</p>
+  <p>© 2026 Ceci Events — Lusaka’s premier event planning & design.</p>
+  <p style="margin-top:0.5rem;">Creating unforgettable moments in Zambia.</p>
 </footer>
 
 <script>
-  // Mobile menu toggle
   const mobileBtn = document.getElementById('mobileMenu');
   const navLinks = document.getElementById('navLinks');
   mobileBtn.addEventListener('click', () => {
@@ -476,30 +404,28 @@
       navLinks.style.top = '70px';
       navLinks.style.left = '0';
       navLinks.style.width = '100%';
-      navLinks.style.backgroundColor = 'var(--cream)';
+      navLinks.style.backgroundColor = '#fefaf5';
       navLinks.style.padding = '2rem';
       navLinks.style.gap = '1.5rem';
       navLinks.style.borderBottom = '1px solid var(--gold)';
     }
   });
 
-  // Contact form handler (demo)
   const contactForm = document.getElementById('contactForm');
   contactForm.addEventListener('submit', (e) => {
     e.preventDefault();
     const name = document.getElementById('name').value;
     if (!name) return alert('Please enter your name');
-    alert(`✨ Thank you ${name}! Your inquiry has been sent. We'll be in touch soon.`);
+    alert(`🎉 Thank you ${name}! We’ll contact you about your Lusaka event soon.`);
     contactForm.reset();
   });
 
-  // smooth scroll for anchor links
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
       e.preventDefault();
       const target = document.querySelector(this.getAttribute('href'));
       if (target) {
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        target.scrollIntoView({ behavior: 'smooth' });
         if (navLinks.style.display === 'flex') navLinks.style.display = 'none';
       }
     });
