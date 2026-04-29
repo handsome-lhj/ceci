@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-  <title>Ceci Exclusive Event | Invitation Only</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ceci Events | Luxury Event Planning</title>
   <style>
     * {
       margin: 0;
@@ -12,457 +12,497 @@
     }
 
     body {
-      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, sans-serif;
-      background-color: #0a0a0a;
-      color: #ece8e0;
+      font-family: 'Poppins', 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #fef9f0;
+      color: #1e1a15;
       scroll-behavior: smooth;
     }
 
-    /* luxury gradient background */
-    .bg-gradient {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: radial-gradient(circle at 20% 30%, #1a120b, #000000);
-      z-index: -2;
-    }
-
-    .glow {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: radial-gradient(circle at 80% 70%, rgba(212, 175, 55, 0.08), transparent 60%);
-      z-index: -1;
-      pointer-events: none;
-    }
-
-    .container {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 2rem 1.5rem;
+    /* luxury color palette */
+    :root {
+      --gold: #c6a43f;
+      --gold-dark: #a07e2e;
+      --cream: #fef9f0;
+      --charcoal: #2c2824;
+      --soft-black: #1a1612;
     }
 
     /* navigation */
-    .nav {
+    .navbar {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(254, 249, 240, 0.95);
+      backdrop-filter: blur(10px);
+      padding: 1.2rem 2rem;
+      z-index: 1000;
+      border-bottom: 1px solid rgba(198, 164, 63, 0.2);
+      transition: all 0.3s;
+    }
+
+    .nav-container {
+      max-width: 1300px;
+      margin: 0 auto;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      padding: 1rem 0;
-      border-bottom: 1px solid rgba(212, 175, 55, 0.3);
-      margin-bottom: 3rem;
     }
 
     .logo {
       font-size: 1.8rem;
-      font-weight: 500;
-      letter-spacing: 2px;
+      font-weight: 600;
+      letter-spacing: 1px;
     }
 
     .logo span {
-      color: #d4af37;
-      font-weight: 600;
+      color: var(--gold);
     }
 
     .nav-links {
       display: flex;
-      gap: 2rem;
+      gap: 2.2rem;
+      list-style: none;
     }
 
     .nav-links a {
-      color: #ece8e0;
       text-decoration: none;
-      font-weight: 400;
+      color: var(--charcoal);
+      font-weight: 500;
       transition: color 0.2s;
     }
 
     .nav-links a:hover {
-      color: #d4af37;
+      color: var(--gold);
     }
 
-    /* hero */
+    .mobile-menu {
+      display: none;
+      font-size: 1.8rem;
+      cursor: pointer;
+    }
+
+    /* hero section */
     .hero {
-      text-align: center;
-      padding: 3rem 0 5rem 0;
+      min-height: 90vh;
+      background: linear-gradient(135deg, #fdf6e8 0%, #f5ebd4 100%);
+      display: flex;
+      align-items: center;
+      padding: 7rem 2rem 4rem;
     }
 
-    .badge {
-      display: inline-block;
-      background: rgba(212, 175, 55, 0.15);
-      backdrop-filter: blur(4px);
-      border: 1px solid rgba(212, 175, 55, 0.4);
-      padding: 0.4rem 1rem;
-      border-radius: 40px;
-      font-size: 0.8rem;
-      letter-spacing: 1px;
-      margin-bottom: 2rem;
+    .hero-container {
+      max-width: 1300px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
     }
 
-    h1 {
+    .hero-content h1 {
       font-size: 3.8rem;
-      font-weight: 500;
-      letter-spacing: -0.02em;
-      line-height: 1.2;
-    }
-
-    h1 .gold {
-      color: #d4af37;
-    }
-
-    .subhead {
-      font-size: 1.2rem;
-      max-width: 600px;
-      margin: 1.5rem auto;
-      color: #bbb5aa;
-    }
-
-    .countdown {
-      display: flex;
-      justify-content: center;
-      gap: 2rem;
-      flex-wrap: wrap;
-      margin: 3rem 0;
-    }
-
-    .time-box {
-      background: rgba(20, 18, 16, 0.6);
-      backdrop-filter: blur(8px);
-      padding: 1rem 1.8rem;
-      border-radius: 24px;
-      border: 1px solid rgba(212, 175, 55, 0.3);
-      min-width: 100px;
-    }
-
-    .time-number {
-      font-size: 2.8rem;
       font-weight: 600;
-      line-height: 1;
-      color: #d4af37;
+      line-height: 1.2;
+      margin-bottom: 1.5rem;
     }
 
-    .time-label {
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 2px;
+    .hero-content .highlight {
+      color: var(--gold);
     }
 
-    .btn-group {
-      display: flex;
-      gap: 1rem;
-      justify-content: center;
-      flex-wrap: wrap;
+    .hero-content p {
+      font-size: 1.1rem;
+      color: #4a4540;
+      margin-bottom: 2rem;
+      max-width: 500px;
     }
 
     .btn {
-      padding: 0.9rem 2.2rem;
-      border-radius: 40px;
-      font-weight: 500;
-      text-decoration: none;
-      transition: all 0.2s;
       display: inline-block;
+      padding: 1rem 2.2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s;
     }
 
     .btn-primary {
-      background: #d4af37;
-      color: #0a0a0a;
+      background: var(--gold);
+      color: white;
       border: none;
     }
 
     .btn-primary:hover {
-      background: #c9a227;
-      transform: scale(1.02);
+      background: var(--gold-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(198, 164, 63, 0.3);
     }
 
     .btn-outline {
-      border: 1px solid #d4af37;
-      color: #d4af37;
-      background: transparent;
+      border: 2px solid var(--gold);
+      color: var(--charcoal);
+      margin-left: 1rem;
     }
 
     .btn-outline:hover {
-      background: rgba(212, 175, 55, 0.1);
+      background: var(--gold);
+      color: white;
     }
 
-    /* section style */
-    section {
-      margin: 6rem 0;
+    .hero-image {
+      background: linear-gradient(45deg, #e8ddcd, #d4c5b2);
+      border-radius: 30px;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      color: #8b7a66;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+    }
+
+    /* sections */
+    .section {
+      padding: 5rem 2rem;
+      max-width: 1300px;
+      margin: 0 auto;
     }
 
     .section-title {
-      font-size: 2.2rem;
-      margin-bottom: 2rem;
-      position: relative;
-      display: inline-block;
+      font-size: 2.5rem;
+      text-align: center;
+      margin-bottom: 1rem;
     }
 
-    .section-title:after {
-      content: '';
-      position: absolute;
-      bottom: -8px;
-      left: 0;
-      width: 60px;
-      height: 3px;
-      background: #d4af37;
+    .section-subtitle {
+      text-align: center;
+      color: #6b6258;
+      max-width: 700px;
+      margin: 0 auto 3rem;
     }
 
-    .event-details {
+    /* services grid */
+    .services-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 2rem;
       margin-top: 2rem;
     }
 
-    .detail-card {
-      background: rgba(30, 28, 26, 0.6);
-      backdrop-filter: blur(4px);
-      padding: 1.8rem;
-      border-radius: 28px;
-      border: 1px solid rgba(212, 175, 55, 0.2);
+    .service-card {
+      background: white;
+      padding: 2rem;
+      border-radius: 24px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+      transition: all 0.3s;
+      border: 1px solid #f0e5d8;
+      text-align: center;
     }
 
-    .detail-card h3 {
-      color: #d4af37;
-      margin-bottom: 0.8rem;
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 30px rgba(0,0,0,0.08);
+      border-color: var(--gold);
     }
 
-    /* gallery */
+    .service-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .service-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    /* portfolio gallery */
     .gallery-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 1.2rem;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
     }
 
     .gallery-item {
-      background: #2a2622;
-      aspect-ratio: 1 / 1;
+      aspect-ratio: 4/3;
+      background: linear-gradient(145deg, #e5d9cc, #d6c8b8);
       border-radius: 24px;
       display: flex;
       align-items: center;
       justify-content: center;
-      color: #aaa;
-      font-size: 0.9rem;
-      border: 1px solid rgba(212, 175, 55, 0.2);
-      transition: all 0.2s;
+      color: #9b8a74;
+      font-weight: 500;
+      transition: all 0.3s;
+      cursor: pointer;
     }
 
     .gallery-item:hover {
-      border-color: #d4af37;
-      background: #352f2a;
+      transform: scale(0.98);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
     }
 
-    /* RSVP form */
-    .form-card {
-      max-width: 700px;
-      background: rgba(18, 16, 14, 0.8);
-      backdrop-filter: blur(10px);
-      padding: 2rem;
-      border-radius: 32px;
-      border: 1px solid rgba(212, 175, 55, 0.3);
+    /* about */
+    .about-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
     }
 
-    .input-group {
+    .about-text p {
+      margin-bottom: 1rem;
+      line-height: 1.6;
+      color: #3c3732;
+    }
+
+    .about-stats {
+      display: flex;
+      gap: 2rem;
+      margin-top: 1.5rem;
+    }
+
+    .stat {
+      text-align: center;
+    }
+
+    .stat-number {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    /* contact form */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+    }
+
+    .form-group {
       margin-bottom: 1.2rem;
     }
 
     input, select, textarea {
       width: 100%;
       padding: 1rem;
-      background: #1e1c1a;
-      border: 1px solid #3a3530;
-      border-radius: 20px;
-      color: white;
+      border: 1px solid #ddd2c4;
+      border-radius: 16px;
       font-family: inherit;
+      background: white;
     }
 
-    input:focus, select:focus, textarea:focus {
+    input:focus, textarea:focus {
       outline: none;
-      border-color: #d4af37;
+      border-color: var(--gold);
     }
 
-    label {
-      display: block;
-      margin-bottom: 0.4rem;
-      font-size: 0.9rem;
+    .contact-info p {
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
     }
 
     .footer {
+      background: var(--charcoal);
+      color: #ccc;
       text-align: center;
-      border-top: 1px solid rgba(212, 175, 55, 0.2);
-      padding: 2rem 0;
-      margin-top: 4rem;
-      font-size: 0.8rem;
-      color: #aaa;
+      padding: 2rem;
+      margin-top: 2rem;
     }
 
-    @media (max-width: 720px) {
-      h1 {
-        font-size: 2.4rem;
+    @media (max-width: 768px) {
+      .hero-container, .about-content, .contact-grid {
+        grid-template-columns: 1fr;
       }
-      .nav {
-        flex-direction: column;
-        gap: 1rem;
+      .nav-links {
+        display: none;
       }
-      .countdown {
-        gap: 1rem;
+      .mobile-menu {
+        display: block;
       }
-      .time-box {
-        padding: 0.6rem 1rem;
-        min-width: 70px;
+      .hero-content h1 {
+        font-size: 2.5rem;
       }
-      .time-number {
-        font-size: 1.8rem;
+      .section {
+        padding: 3rem 1.5rem;
       }
     }
   </style>
 </head>
 <body>
-<div class="bg-gradient"></div>
-<div class="glow"></div>
 
-<div class="container">
-  <div class="nav">
-    <div class="logo">CECI <span>EXCLUSIVE</span></div>
-    <div class="nav-links">
-      <a href="#">Home</a>
-      <a href="#details">Event</a>
-      <a href="#gallery">Moments</a>
-      <a href="#rsvp">RSVP</a>
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">CECI <span>EVENTS</span></div>
+    <div class="mobile-menu" id="mobileMenu">☰</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section id="home" class="hero">
+  <div class="hero-container">
+    <div class="hero-content">
+      <h1>Where <span class="highlight">moments</span> become <span class="highlight">masterpieces</span></h1>
+      <p>Ceci Events crafts unforgettable weddings, corporate galas, and private celebrations with elegance and precision.</p>
+      <div>
+        <a href="#contact" class="btn btn-primary">Plan Your Event →</a>
+        <a href="#services" class="btn btn-outline">Explore Services</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      ✨ Signature Event Curation ✨
     </div>
   </div>
+</section>
 
-  <div class="hero">
-    <div class="badge">✦ INVITATION ONLY ✦</div>
-    <h1>CECI <span class="gold">EXCLUSIVE</span> EVENT</h1>
-    <div class="subhead">An intimate evening of luxury, art, and couture. Limited seats — curated guest list.</div>
-
-    <div class="countdown" id="countdown">
-      <div class="time-box"><div class="time-number" id="days">00</div><div class="time-label">Days</div></div>
-      <div class="time-box"><div class="time-number" id="hours">00</div><div class="time-label">Hours</div></div>
-      <div class="time-box"><div class="time-number" id="minutes">00</div><div class="time-label">Minutes</div></div>
-      <div class="time-box"><div class="time-number" id="seconds">00</div><div class="time-label">Seconds</div></div>
+<section id="services" class="section">
+  <h2 class="section-title">Our Services</h2>
+  <p class="section-subtitle">Full-service planning tailored to your vision — from concept to execution.</p>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">💍</div>
+      <h3>Weddings</h3>
+      <p>Romantic, bespoke weddings that reflect your love story. Venue, design, coordination & more.</p>
     </div>
-
-    <div class="btn-group">
-      <a href="#rsvp" class="btn btn-primary">Request Invitation</a>
-      <a href="#details" class="btn btn-outline">View Details</a>
+    <div class="service-card">
+      <div class="service-icon">🏢</div>
+      <h3>Corporate Events</h3>
+      <p>Galas, conferences, product launches — flawless execution for your brand.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🎉</div>
+      <h3>Private Parties</h3>
+      <p>Milestone birthdays, anniversaries, intimate gatherings with a luxury touch.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🖼️</div>
+      <h3>Event Design</h3>
+      <p>Floral, lighting, decor & styling — creating immersive atmospheres.</p>
     </div>
   </div>
+</section>
 
-  <section id="details">
-    <h2 class="section-title">The Experience</h2>
-    <div class="event-details">
-      <div class="detail-card">
-        <h3>📅 Date & Time</h3>
-        <p>Saturday, June 14, 2026<br>8:00 PM – 1:00 AM (CEST)</p>
-      </div>
-      <div class="detail-card">
-        <h3>📍 Venue</h3>
-        <p>Palais Ceci, Grand Salon<br>Private address shared upon confirmation</p>
-      </div>
-      <div class="detail-card">
-        <h3>✨ Dress Code</h3>
-        <p>Black Tie / Avant-garde Elegance<br>Gold & champagne accents encouraged</p>
-      </div>
-      <div class="detail-card">
-        <h3>🎧 Special Guest</h3>
-        <p>Live performance & immersive art curation<br>Signature cocktail by mixologist</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="gallery">
-    <h2 class="section-title">Moments from previous editions</h2>
-    <div class="gallery-grid">
-      <div class="gallery-item">✨ Gala ambiance</div>
-      <div class="gallery-item">🥂 Ceci signature toast</div>
-      <div class="gallery-item">🎨 Curated exhibition</div>
-      <div class="gallery-item">💃 Après soirée</div>
-    </div>
-  </section>
-
-  <section id="rsvp">
-    <h2 class="section-title">Request your invitation</h2>
-    <div class="form-card">
-      <form id="rsvpForm">
-        <div class="input-group">
-          <label>Full name *</label>
-          <input type="text" id="name" required placeholder="e.g. Ceci Laurent">
-        </div>
-        <div class="input-group">
-          <label>Email address *</label>
-          <input type="email" id="email" required placeholder="hello@ceci.com">
-        </div>
-        <div class="input-group">
-          <label>Guest of / Affiliation (optional)</label>
-          <input type="text" id="affiliation" placeholder="Press / VIP / Partner">
-        </div>
-        <div class="input-group">
-          <label>Number of guests (including you)</label>
-          <select id="guests">
-            <option>1</option>
-            <option>2</option>
-            <option>3</option>
-            <option>4</option>
-          </select>
-        </div>
-        <div class="input-group">
-          <label>Special requests / dietary</label>
-          <textarea rows="2" placeholder="Optional"></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary" style="width:100%">Submit request</button>
-        <p style="font-size:0.75rem; margin-top:1rem; text-align:center;">* This is a demo — submissions will be logged to console (WordPress integration ready)</p>
-      </form>
-    </div>
-  </section>
-
-  <div class="footer">
-    © 2026 Ceci Exclusive Event — Curated experiences. All rights reserved.<br>
-    <span style="font-size:0.7rem;">By invitation only | Privacy & terms</span>
+<section id="portfolio" class="section">
+  <h2 class="section-title">Recent Celebrations</h2>
+  <p class="section-subtitle">A glimpse into our world of curated excellence.</p>
+  <div class="gallery-grid">
+    <div class="gallery-item">🌸 Garden Wedding</div>
+    <div class="gallery-item">🥂 Corporate Gala</div>
+    <div class="gallery-item">🎂 50th Birthday</div>
+    <div class="gallery-item">🏛️ Museum Fundraiser</div>
   </div>
-</div>
+</section>
+
+<section id="about" class="section">
+  <div class="about-content">
+    <div class="about-text">
+      <h2 class="section-title" style="text-align:left;">Behind Ceci Events</h2>
+      <p>Founded by Cecilia Moreno, Ceci Events brings over 12 years of experience in luxury event production. We believe every event should feel effortless for the host and magical for the guests.</p>
+      <p>Our team handles logistics, design, vendor management, and on-the-day coordination — so you can truly enjoy your celebration.</p>
+      <div class="about-stats">
+        <div class="stat"><div class="stat-number">250+</div><div>Events</div></div>
+        <div class="stat"><div class="stat-number">50+</div><div>Vendors</div></div>
+        <div class="stat"><div class="stat-number">100%</div><div>Stress-free</div></div>
+      </div>
+    </div>
+    <div class="hero-image" style="height: 300px;">✨ Cecilia Moreno ✨<br>Founder & Creative Director</div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2 class="section-title">Let's Create Together</h2>
+  <p class="section-subtitle">Tell us about your vision — we’ll make it unforgettable.</p>
+  <div class="contact-grid">
+    <form id="contactForm">
+      <div class="form-group">
+        <input type="text" id="name" placeholder="Full name *" required>
+      </div>
+      <div class="form-group">
+        <input type="email" id="email" placeholder="Email address *" required>
+      </div>
+      <div class="form-group">
+        <input type="tel" id="phone" placeholder="Phone number">
+      </div>
+      <div class="form-group">
+        <select id="eventType">
+          <option>Select event type</option>
+          <option>Wedding</option>
+          <option>Corporate Event</option>
+          <option>Private Party</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <textarea rows="3" id="message" placeholder="Tell us about your vision..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%">Send Inquiry</button>
+      <p style="font-size:0.75rem; margin-top:1rem;">We’ll respond within 24 hours.</p>
+    </form>
+    <div class="contact-info">
+      <p>📧 hello@cecievents.com</p>
+      <p>📞 +1 (555) 789-0123</p>
+      <p>📍 Miami | New York | Los Angeles</p>
+      <p>⏰ Mon-Fri: 9am - 7pm EST</p>
+      <div style="margin-top:2rem; background:#f5ebd4; padding:1rem; border-radius:20px;">
+        ✨ Follow us: @cecievents
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© 2026 Ceci Events — Luxury Event Planning. All rights reserved.</p>
+  <p style="margin-top:0.5rem;">Creating moments that last a lifetime.</p>
+</footer>
 
 <script>
-  // Countdown timer (set to June 14, 2026, 20:00:00)
-  const targetDate = new Date(2026, 5, 14, 20, 0, 0).getTime();
-
-  function updateCountdown() {
-    const now = new Date().getTime();
-    const distance = targetDate - now;
-
-    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-    const hours = Math.floor((distance % (86400000)) / (3600000));
-    const minutes = Math.floor((distance % 3600000) / 60000);
-    const seconds = Math.floor((distance % 60000) / 1000);
-
-    document.getElementById('days').innerText = days < 10 ? '0' + days : days;
-    document.getElementById('hours').innerText = hours < 10 ? '0' + hours : hours;
-    document.getElementById('minutes').innerText = minutes < 10 ? '0' + minutes : minutes;
-    document.getElementById('seconds').innerText = seconds < 10 ? '0' + seconds : seconds;
-
-    if (distance < 0) {
-      document.getElementById('countdown').innerHTML = '<div class="time-box">Event has started</div>';
+  // Mobile menu toggle
+  const mobileBtn = document.getElementById('mobileMenu');
+  const navLinks = document.getElementById('navLinks');
+  mobileBtn.addEventListener('click', () => {
+    if (navLinks.style.display === 'flex') {
+      navLinks.style.display = 'none';
+    } else {
+      navLinks.style.display = 'flex';
+      navLinks.style.flexDirection = 'column';
+      navLinks.style.position = 'absolute';
+      navLinks.style.top = '70px';
+      navLinks.style.left = '0';
+      navLinks.style.width = '100%';
+      navLinks.style.backgroundColor = 'var(--cream)';
+      navLinks.style.padding = '2rem';
+      navLinks.style.gap = '1.5rem';
+      navLinks.style.borderBottom = '1px solid var(--gold)';
     }
-  }
-  setInterval(updateCountdown, 1000);
-  updateCountdown();
+  });
 
-  // RSVP form handler (demo)
-  const form = document.getElementById('rsvpForm');
-  form.addEventListener('submit', function(e) {
+  // Contact form handler (demo)
+  const contactForm = document.getElementById('contactForm');
+  contactForm.addEventListener('submit', (e) => {
     e.preventDefault();
     const name = document.getElementById('name').value;
-    const email = document.getElementById('email').value;
-    if (!name || !email) {
-      alert('Please fill in name and email.');
-      return;
-    }
-    console.log('RSVP request:', { name, email, affiliation: document.getElementById('affiliation').value, guests: document.getElementById('guests').value });
-    alert('✨ Thank you, ' + name + '! Your invitation request has been received. Our concierge will contact you.');
-    form.reset();
+    if (!name) return alert('Please enter your name');
+    alert(`✨ Thank you ${name}! Your inquiry has been sent. We'll be in touch soon.`);
+    contactForm.reset();
+  });
+
+  // smooth scroll for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (navLinks.style.display === 'flex') navLinks.style.display = 'none';
+      }
+    });
   });
 </script>
 </body>
